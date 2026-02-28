@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple 4-Image Gallery</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        main {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 900px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .gallery-grid img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .gallery-grid img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            margin-top: 30px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <header>
+            <h1>My 4-Photo Gallery</h1>
+        </header>
+
+        <section class="gallery-grid">
+            <img src="https://picsum.photos/id/10/400/300" alt="Nature 1">
+            <img src="https://picsum.photos/id/20/400/300" alt="Nature 2">
+            <img src="https://picsum.photos/id/30/400/300" alt="Nature 3">
+            <img src="https://picsum.photos/id/40/400/300" alt="Nature 4">
+        </section>
+
+        <article>
+            <h3>Gallery Highlights</h3>
+            <ul>
+                <li>High Quality Images</li>
+                <li>Responsive Layout</li>
+                <li>Modern Minimalist Design</li>
+            </ul>
+            <p>Check out more photos on <a href="https://unsplash.com" target="_blank">Unsplash</a>.</p>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Gallery Project</p>
+    </footer>
+
+</body>
+</html>
